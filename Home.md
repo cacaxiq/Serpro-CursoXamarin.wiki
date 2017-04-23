@@ -41,6 +41,7 @@ https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/navi
 ## Aula 05
 * ListView
 * Maps  
+* Gráficos 
 https://developer.xamarin.com/guides/xamarin-forms/user-interface/map/  
 https://developer.xamarin.com/guides/xamarin-forms/user-interface/listview/
 ## Aula 06
