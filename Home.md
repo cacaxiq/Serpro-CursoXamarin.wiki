@@ -45,9 +45,12 @@ https://developer.xamarin.com/guides/xamarin-forms/user-interface/map/
 https://developer.xamarin.com/guides/xamarin-forms/user-interface/listview/
 ## Aula 06
 * Armazenamento de Dados - SQLite  
+* Trabalhando com Serviços  
+https://developer.xamarin.com/guides/xamarin-forms/cloud-services/consuming/  
 https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/databases/
 ## Aula 07
 * Devops utilizando VSTS
+* Notificações
 ## Aula 08
 * Construção de App
 
