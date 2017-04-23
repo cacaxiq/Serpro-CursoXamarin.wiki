@@ -23,19 +23,28 @@
     * XAML / Code
 
 https://developer.xamarin.com/guides/xamarin-forms/user-interface/controls/
-
 ## Aula 03
 * Bindable Properties
 * Custom Control
 * Behavior
 * Custom renders
+* Gestos  
+https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/custom-renderer/  
+https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/behaviors/  
+https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/dependency-service/  
+https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/gestures/
 ## Aula 04
-* Styles
+* Navegação
+* Styles  
+https://developer.xamarin.com/guides/xamarin-forms/user-interface/styles/#  
+https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/navigation/
 ## Aula 05
 * ListView
+* Maps  
+https://developer.xamarin.com/guides/xamarin-forms/user-interface/map/  
+https://developer.xamarin.com/guides/xamarin-forms/user-interface/listview/
 ## Aula 06
-* Armazenamento de Dados - SQLite
-
+* Armazenamento de Dados - SQLite  
 https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/databases/
 ## Aula 07
 * Devops utilizando VSTS
