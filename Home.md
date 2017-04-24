@@ -2,7 +2,8 @@
 
 ## Aula 01
 * Apresentação
-* Conhecendo o Xamarin
+* Conhecendo o Xamarin  
+![](https://www.xamarin.com/content/images/pages/platform/code-sharing@2x.png)
 * Xamarin é nativo?
 * Tipos de compartilhamento
     * Projeto Shared 
