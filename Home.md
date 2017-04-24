@@ -21,14 +21,17 @@ https://developer.xamarin.com/guides/cross-platform/application_fundamentals/pcl
 
 ## Aula 02
 * Conhecendo Xamarin Forms
-    * Pages
-    * Layouts
+    * Pages  
+    ![](https://developer.xamarin.com/guides/xamarin-forms/user-interface/controls/pages/Images/Pages.png)
+    * Layouts  
+    ![](https://developer.xamarin.com/guides/xamarin-forms/user-interface/controls/layouts/Images/Layouts.png)
     * Views
     * Cells
     * Ciclo de Vida
-    * XAML / Code
-
-https://developer.xamarin.com/guides/xamarin-forms/user-interface/controls/
+    * XAML / Code  
+https://developer.xamarin.com/guides/xamarin-forms/user-interface/controls/  
+https://developer.xamarin.com/guides/xamarin-forms/user-interface/controls/views/  
+https://developer.xamarin.com/guides/xamarin-forms/user-interface/controls/cells/
 ## Aula 03
 * Bindable Properties
 * Custom Control
