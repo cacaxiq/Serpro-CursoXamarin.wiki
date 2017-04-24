@@ -5,13 +5,16 @@
 * Conhecendo o Xamarin
 * Xamarin é nativo?
 * Tipos de compartilhamento
-    * Projeto Shared
+    * Projeto Shared 
+    ![Shared Projects](https://developer.xamarin.com/guides/cross-platform/application_fundamentals/code-sharing/Images/ConceptualArchitecture.png)
     * Projeto Portable 
     * Compartilhamento de backend
     * Compartilhamento de UI
 * Xamarin iOS
 * Xamarin Android
-* Xamarin Forms
+* Xamarin Forms 
+https://developer.xamarin.com/guides/cross-platform/application_fundamentals/code-sharing/ 
+
 
 ## Aula 02
 * Conhecendo Xamarin Forms
