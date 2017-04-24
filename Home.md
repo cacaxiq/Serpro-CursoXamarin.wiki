@@ -29,6 +29,7 @@ https://developer.xamarin.com/guides/xamarin-forms/user-interface/controls/
 * Behavior
 * Custom renders
 * Gestos  
+https://developer.xamarin.com/guides/xamarin-forms/xaml/bindable-properties/ 
 https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/custom-renderer/  
 https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/behaviors/  
 https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/dependency-service/  
