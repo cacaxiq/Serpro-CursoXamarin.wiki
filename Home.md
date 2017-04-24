@@ -1,4 +1,6 @@
-# Welcome to the Serpro-CursoXamarin wiki!
+# Conteudo Curso Xamarin  
+
+Carga horária: 32hrs
 
 ## Aula 01
 * Apresentação
