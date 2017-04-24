@@ -8,12 +8,14 @@
     * Projeto Shared 
     ![Shared Projects](https://developer.xamarin.com/guides/cross-platform/application_fundamentals/code-sharing/Images/ConceptualArchitecture.png)
     * Projeto Portable 
+    ![Portable Class Library](https://developer.xamarin.com/guides/cross-platform/application_fundamentals/pcl/introduction_to_portable_class_libraries/Images/image1.png)
     * Compartilhamento de backend
     * Compartilhamento de UI
 * Xamarin iOS
 * Xamarin Android
-* Xamarin Forms 
-https://developer.xamarin.com/guides/cross-platform/application_fundamentals/code-sharing/ 
+* Xamarin Forms  
+https://developer.xamarin.com/guides/cross-platform/application_fundamentals/code-sharing/  
+https://developer.xamarin.com/guides/cross-platform/application_fundamentals/pcl/
 
 
 ## Aula 02
