@@ -35,6 +35,11 @@ https://developer.xamarin.com/guides/xamarin-forms/user-interface/controls/
 https://developer.xamarin.com/guides/xamarin-forms/user-interface/controls/views/  
 https://developer.xamarin.com/guides/xamarin-forms/user-interface/controls/cells/
 ## Aula 03
+* Navegação
+* Styles  
+https://developer.xamarin.com/guides/xamarin-forms/user-interface/styles/#  
+https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/navigation/
+## Aula 04
 * Bindable Properties
 * Custom Control
 * Behavior
@@ -45,11 +50,6 @@ https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/cust
 https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/behaviors/  
 https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/dependency-service/  
 https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/gestures/
-## Aula 04
-* Navegação
-* Styles  
-https://developer.xamarin.com/guides/xamarin-forms/user-interface/styles/#  
-https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/navigation/
 ## Aula 05
 * ListView
 * Maps  
